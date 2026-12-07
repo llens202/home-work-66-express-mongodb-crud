@@ -52,7 +52,7 @@
 Склонуй репозиторій домашнього завдання з GitHub і перейди до його папки:
 
 ```bash
-git clone <URL-репозиторію>
+git clone https://github.com/llens202/home-work-66-express-mongodb-crud
 cd home-work-66-express-mongodb-crud
 ```
 
